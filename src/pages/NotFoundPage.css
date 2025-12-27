@@ -1,0 +1,179 @@
+.not-found-page {
+  background: linear-gradient(135deg, #f9fafb 0%, #ffffff 100%);
+  text-align: center;
+}
+
+.not-found-page .error-code-section {
+  animation: fadeInDown 0.6s ease-out;
+}
+
+.not-found-page h1 {
+  color: #0056b3;
+  font-weight: 800;
+  font-size: 5rem;
+  line-height: 1;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 10px;
+}
+
+.not-found-page .display-6 {
+  color: #333;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.error-message {
+  animation: fadeInUp 0.6s ease-out 0.2s both;
+}
+
+.error-message .lead {
+  color: #666;
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+.error-illustration {
+  animation: fadeInUp 0.6s ease-out 0.4s both;
+  margin: 40px 0;
+}
+
+.suggested-actions {
+  animation: fadeInUp 0.6s ease-out 0.6s both;
+}
+
+.suggested-actions h5 {
+  color: #333;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.suggested-actions .btn {
+  padding: 12px 30px;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.suggested-actions .btn-primary {
+  background-color: #0056b3;
+  border-color: #0056b3;
+}
+
+.suggested-actions .btn-primary:hover {
+  background-color: #003d82;
+  border-color: #003d82;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 86, 179, 0.3);
+}
+
+.suggested-actions .btn-outline-primary {
+  color: #0056b3;
+  border-color: #0056b3;
+}
+
+.suggested-actions .btn-outline-primary:hover {
+  background-color: #0056b3;
+  color: white;
+  transform: translateY(-3px);
+}
+
+.helpful-links {
+  animation: fadeInUp 0.6s ease-out 0.8s both;
+  margin: 40px 0;
+}
+
+.helpful-links h6 {
+  color: #333;
+  font-weight: 700;
+  margin-bottom: 20px;
+  font-size: 1rem;
+}
+
+.helpful-links a {
+  color: #0056b3;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.helpful-links a:hover {
+  color: #003d82;
+  text-decoration: underline;
+  transform: translateY(-2px);
+}
+
+.contact-section {
+  animation: fadeInUp 0.6s ease-out 1s both;
+}
+
+.contact-section p {
+  color: #666;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.contact-section a {
+  color: #0056b3;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.contact-section a:hover {
+  color: #003d82;
+  text-decoration: underline;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .not-found-page h1 {
+    font-size: 3rem;
+  }
+
+  .not-found-page .display-6 {
+    font-size: 1.5rem;
+  }
+
+  .error-message .lead {
+    font-size: 1rem;
+  }
+
+  .error-illustration svg {
+    width: 150px;
+    height: 150px;
+  }
+
+  .suggested-actions .btn {
+    padding: 10px 20px;
+    font-size: 0.95rem;
+  }
+
+  .helpful-links a {
+    display: block;
+    margin-bottom: 8px;
+  }
+}

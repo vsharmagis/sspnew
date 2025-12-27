@@ -1,0 +1,253 @@
+.leadership-page {
+  background: #f9fafb;
+}
+
+.leadership-hero {
+  background: linear-gradient(135deg, #0056b3 0%, #003d82 100%);
+  color: white;
+  padding: 80px 0;
+}
+
+.leadership-hero h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  margin-bottom: 1.5rem;
+}
+
+.leadership-hero .lead {
+  font-size: 1.3rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.leadership-team {
+  background: white;
+}
+
+.leadership-card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.leadership-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  transform: translateY(-8px);
+}
+
+.leader-header {
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.leader-name {
+  color: #0056b3;
+  font-weight: 700;
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.leader-position {
+  color: #666;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.experience-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #0056b3, #003d82);
+  color: white;
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.leader-bio {
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.specialization {
+  background: #f0f7ff;
+  padding: 1rem;
+  border-radius: 8px;
+  border-left: 4px solid #0056b3;
+}
+
+.specialization strong {
+  color: #0056b3;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.specialization p {
+  margin: 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.leader-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.contact-link {
+  color: #0056b3;
+  text-decoration: none;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  transition: all 0.3s ease;
+  padding: 0.5rem;
+  border-radius: 4px;
+}
+
+.contact-link:hover {
+  background: #f0f7ff;
+  color: #003d82;
+  transform: translateX(5px);
+}
+
+/* Leadership Values Section */
+.leadership-values {
+  background: linear-gradient(135deg, #f9fafb 0%, #ffffff 100%);
+}
+
+.value-card {
+  padding: 2rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  border-top: 4px solid #0056b3;
+}
+
+.value-card:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  transform: translateY(-5px);
+}
+
+.value-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  display: inline-block;
+}
+
+.value-card h4 {
+  color: #0056b3;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.value-card p {
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+/* Leadership CTA Section */
+.leadership-cta {
+  background: linear-gradient(135deg, #0056b3 0%, #003d82 100%);
+  color: white;
+}
+
+.leadership-cta h2 {
+  font-weight: 800;
+  font-size: 2.5rem;
+  color: white;
+}
+
+.leadership-cta .lead {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.1rem;
+}
+
+.leadership-cta .btn {
+  padding: 12px 32px;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.leadership-cta .btn-success {
+  background: #25d366;
+  border-color: #25d366;
+}
+
+.leadership-cta .btn-success:hover {
+  background: #1fa852;
+  border-color: #1fa852;
+  transform: translateY(-3px);
+}
+
+.leadership-cta .btn-primary {
+  background: white;
+  color: #0056b3;
+  border-color: white;
+}
+
+.leadership-cta .btn-primary:hover {
+  background: #f0f7ff;
+  color: #003d82;
+  transform: translateY(-3px);
+}
+
+.leadership-cta .btn-outline-primary {
+  color: white;
+  border-color: white;
+}
+
+.leadership-cta .btn-outline-primary:hover {
+  background: white;
+  color: #0056b3;
+  transform: translateY(-3px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .leadership-hero h1 {
+    font-size: 2rem;
+  }
+
+  .leader-name {
+    font-size: 1.2rem;
+  }
+
+  .leadership-cta h2 {
+    font-size: 1.8rem;
+  }
+
+  .leadership-cta .btn {
+    padding: 10px 24px;
+    font-size: 0.9rem;
+    width: 100%;
+  }
+
+  .leadership-cta .d-flex {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 576px) {
+  .leadership-hero {
+    padding: 40px 0;
+  }
+
+  .leadership-hero h1 {
+    font-size: 1.75rem;
+  }
+
+  .leadership-card {
+    margin-bottom: 1rem;
+  }
+
+  .value-card {
+    margin-bottom: 1rem;
+  }
+}

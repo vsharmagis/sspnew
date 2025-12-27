@@ -1,0 +1,128 @@
+.terms-conditions-page {
+  background: linear-gradient(135deg, #f9fafb 0%, #ffffff 100%);
+  min-height: 100vh;
+  padding: 60px 0;
+}
+
+.terms-conditions-page h1 {
+  color: #0056b3;
+  font-weight: 700;
+  margin-bottom: 30px;
+  border-bottom: 4px solid #0056b3;
+  padding-bottom: 15px;
+}
+
+.terms-conditions-page .lead {
+  font-size: 1.1rem;
+  color: #666;
+}
+
+.terms-section {
+  background: white;
+  padding: 30px;
+  margin-bottom: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.3s ease;
+}
+
+.terms-section:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.terms-section h2 {
+  color: #0056b3;
+  font-weight: 600;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.terms-section h4 {
+  color: #333;
+  font-weight: 600;
+  margin-top: 25px;
+  margin-bottom: 12px;
+}
+
+.terms-section p {
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.terms-section ul {
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+.terms-section li {
+  color: #555;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.terms-section a {
+  color: #0056b3;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.terms-section a:hover {
+  color: #003d82;
+  text-decoration: underline;
+}
+
+.contact-info {
+  background: #f0f7ff;
+  padding: 20px;
+  border-left: 4px solid #0056b3;
+  border-radius: 4px;
+}
+
+.contact-info p {
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.contact-info a {
+  color: #0056b3;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .terms-conditions-page {
+    padding: 40px 0;
+  }
+
+  .terms-conditions-page h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+
+  .terms-section {
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+
+  .terms-section h2 {
+    font-size: 1.3rem;
+  }
+
+  .terms-section h4 {
+    font-size: 1.05rem;
+    margin-top: 15px;
+  }
+
+  .terms-section p,
+  .terms-section li {
+    font-size: 0.95rem;
+  }
+}
